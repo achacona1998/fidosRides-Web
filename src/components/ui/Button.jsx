@@ -1,6 +1,6 @@
 const variants = {
   primary:
-    "border border-white/50 bg-[linear-gradient(135deg,rgb(111_191_115/0.92),rgb(123_160_208/0.85))] text-white backdrop-blur-md backdrop-saturate-150 hover:-translate-y-0.5 hover:brightness-110",
+    "border border-white/50 bg-[rgb(44_110_47/0.88)] text-white backdrop-blur-md backdrop-saturate-150 hover:-translate-y-0.5 hover:brightness-110",
   ghost:
     "glass text-primary-content hover:-translate-y-0.5 hover:text-primary-dark",
   whatsapp:

@@ -23,7 +23,7 @@ export function ContactSection() {
             return (
               <Reveal key={item.id} delay={i * 0.05} className="h-full">
                 <GlassCard className="flex h-full flex-col items-center gap-4 p-8 text-center">
-                  <span className="bg-brand-gradient flex h-14 w-14 items-center justify-center rounded-2xl text-white">
+                  <span className="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/40 bg-[rgb(44_73_110/0.88)] text-white shadow-soft backdrop-blur-md backdrop-saturate-150">
                     {item.logo}
                   </span>
                   <h3 className="font-display text-lg font-bold text-primary-content">

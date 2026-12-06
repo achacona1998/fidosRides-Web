@@ -49,7 +49,7 @@ export function Navbar() {
             {/* Desktop CTA */}
             <a
               href={contact.phoneHref}
-              className="hidden items-center gap-2 rounded-full border border-white/50 bg-[linear-gradient(135deg,rgb(111_191_115/0.92),rgb(123_160_208/0.85))] px-5 py-2.5 text-sm font-semibold text-white shadow-soft backdrop-blur-md backdrop-saturate-150 transition-transform hover:-translate-y-0.5 tablet:inline-flex">
+              className="hidden items-center gap-2 rounded-full border border-white/50 bg-[rgb(44_110_47/0.88)] px-5 py-2.5 text-sm font-semibold text-white shadow-soft backdrop-blur-md backdrop-saturate-150 transition-transform hover:-translate-y-0.5 tablet:inline-flex">
               Call {contact.phone}
             </a>
 
@@ -98,7 +98,7 @@ export function Navbar() {
             ))}
             <a
               href={contact.phoneHref}
-              className="mt-1 flex items-center justify-center gap-2 rounded-xl border border-white/50 bg-[linear-gradient(135deg,rgb(111_191_115/0.92),rgb(123_160_208/0.85))] px-4 py-3 font-semibold text-white shadow-soft backdrop-blur-md backdrop-saturate-150">
+              className="mt-1 flex items-center justify-center gap-2 rounded-xl border border-white/50 bg-[rgb(44_110_47/0.88)] px-4 py-3 font-semibold text-white shadow-soft backdrop-blur-md backdrop-saturate-150">
               Call {contact.phone}
             </a>
           </motion.div>
